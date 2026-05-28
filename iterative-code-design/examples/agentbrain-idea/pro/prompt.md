@@ -8,7 +8,7 @@ This part went on for as long as it was necessary to get the chat context to the
 
 ## Prompt
 
-Pasted the prompt from (iterative code design)[../../prompt.md] into the chat input which adds it as a separate pasted attachment.
+Pasted the prompt from [iterative code design](../../prompt.md) into the chat input which adds it as a separate pasted attachment.
 
 ## Argument intake (pasted these as text into the chat input)
 
