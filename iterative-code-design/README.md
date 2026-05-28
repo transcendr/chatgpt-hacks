@@ -51,3 +51,11 @@ First, have a conversation with ChatGPT about your idea for a tool, app, or what
 
 - The code design document will be a single markdown file and is typically very long and detailed, most times it's 2000 lines or more. Again see the [example result](./examples/agentbrain-idea/thinking-heavy/result.md) for a real world example.
 
+### 4. Next Steps
+
+- Review the code design document or have your agent do so.  
+
+- If all good, you can pass it directly to a local agent (whatever you use - Codex recommended) or even back into ChatGPT thinking or Pro to have the code (or at least the base of it) generated.
+
+- If you want to go even deeper, pass the workflow prompt back into the same ChatGPT chat session with updated `context` details for the next pass. Repeat for as many passes as you need until the document(s) can be passed to another agent or ChatGPT thinking or Pro chat session for full implementation.
+
