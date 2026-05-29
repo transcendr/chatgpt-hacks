@@ -1,5 +1,3 @@
-# Design: AgentBrain system
-
 # Design: golang dev project quality gate protocol
 
 ## Intent and problem statement
