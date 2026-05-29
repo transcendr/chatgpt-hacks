@@ -19,6 +19,13 @@ Each workflow should be self-contained and easy to run from a normal ChatGPT cha
 | --- | --- | --- |
 | `iterative-code-design` | A design-first workflow that makes ChatGPT thinking or pro modes work for a minimum amount time, thinking, gathering context, researching, iterating, and finally produces a very deep and detailed code design document that you can feed to your local agent for full implementation, or pass back into ChatGPT thinking or Pro to have the code (or at least the base of it) generated. | [`iterative-code-design/README.md`](./iterative-code-design/README.md) |
 
+## Examples
+
+The first workflow includes complete example runs under [`iterative-code-design/examples`](./iterative-code-design/examples/):
+
+- [`agentbrain-idea`](./iterative-code-design/examples/agentbrain-idea/) — product/system design examples across thinking-heavy and Pro modes.
+- [`golangapp-qa-design`](./iterative-code-design/examples/golangapp-qa-design/) — a thinking-heavy run that produces a Go project quality-gate protocol.
+
 ## How to use a workflow
 
 1. Open the workflow directory.
@@ -38,6 +45,8 @@ Most workflows are intended for higher-effort ChatGPT modes, especially when the
     ├── README.md
     ├── prompt.md
     └── examples/
+        ├── agentbrain-idea/
+        └── golangapp-qa-design/
 ```
 
 ## Workflow design principles

@@ -45,13 +45,23 @@ First, have a conversation with ChatGPT about your idea for a tool, app, or what
 
 ### 3. What to expect
 
-- ChatGPT should work for a **minimum** of the minimum effort time floor you provided as an intake argument. That said, I have not tested its limits, but longer is not alway better. Somewhere between 15 and 30 minutes is a good choice depending on the potential complexity of your idea.
+- ChatGPT should work for a **minimum** of the minimum effort time floor you provided as an intake argument. That said, I have not tested its limits, but longer is not always better. Somewhere between 15 and 30 minutes is a good choice depending on the potential complexity of your idea.
 
-- Once completed, it will provide a normal response with the code design document as a clickable/downloadable link in the chat history.  See the [example response](./examples/agentbrain-idea/thinking-heavy/response.md) for a real world example.
+- Once completed, it will provide a normal response with the code design document as a clickable/downloadable link in the chat history. See the examples below for real-world outputs.
 
-- The code design document will be a single markdown file and is typically very long and detailed, most times it's 2000 lines or more. Again see the [example result](./examples/agentbrain-idea/thinking-heavy/result.md) for a real world example.
+- The code design document will be a single markdown file and is typically very long and detailed, most times it's 2000 lines or more.
 
-### 4. Next Steps
+## Examples
+
+| Example | Mode | What it demonstrates | Prompt / response / result |
+| --- | --- | --- | --- |
+| `agentbrain-idea` | `thinking-heavy` | End-to-end system design for a cross-platform Go CLI with Git/filesystem integration, capture transactions, review receipts, and a durable brain repo. | [`prompt`](./examples/agentbrain-idea/thinking-heavy/prompt.md) / [`response`](./examples/agentbrain-idea/thinking-heavy/response.md) / [`result`](./examples/agentbrain-idea/thinking-heavy/result.md) |
+| `agentbrain-idea` | `pro` | Same design target run through Pro/extended mode for comparison against the thinking-heavy output. | [`prompt`](./examples/agentbrain-idea/pro/prompt.md) / [`response`](./examples/agentbrain-idea/pro/response.md) / [`result`](./examples/agentbrain-idea/pro/result.md) |
+| `golangapp-qa-design` | `thinking-heavy` | Quality-gate protocol for a greenfield Go CLI project, including local gates, CI, hooks, static analysis, security checks, dependency checks, architecture-boundary checks, cross-platform validation, and release gates. | [`prompt`](./examples/golangapp-qa-design/thinking-heavy/prompt.md) / [`response`](./examples/golangapp-qa-design/thinking-heavy/response.md) / [`result`](./examples/golangapp-qa-design/thinking-heavy/result.md) |
+
+Each example may also include a `thinking.md` transcript when available, which is useful for comparing how the workflow behaved across modes and requests.
+
+## Next Steps
 
 - Review the code design document or have your agent do so.  
 
